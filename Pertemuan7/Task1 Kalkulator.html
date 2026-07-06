@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Belajar JavaScript</h1>
+    
+    <script>
+        // 1. Mengambil input angka dari user via prompt
+        // Fungsi Number() wajib digunakan agar dibaca sebagai matematika (1 + 10 = 11)
+        // Jika tidak pakai Number(), hasilnya malah digabung sebagai teks (1 + 10 = 110)
+        var angka1 = Number(prompt("Angka 1 ?", 0));
+        var angka2 = Number(prompt("Angka 2 ?", 0));
+
+        // 2. Melakukan proses penjumlahan
+        var hasil = angka1 + angka2;
+
+        // 3. Menampilkan hasil ke halaman web sesuai gambar tugas
+        document.write("<p>Hasil Perhitungan " + hasil + "</p>");
+    </script>
+
+</body>
+</html>

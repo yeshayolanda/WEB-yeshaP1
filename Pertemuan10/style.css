@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0d0d0d;
+  color: white;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+  color: #00cfff;
+  letter-spacing: -1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #00cfff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.3) 0%,
+    rgba(0,0,0,0.7) 60%,
+    rgba(0,0,0,0.95) 100%
+  ),
+url('img/banner.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+#genre {
+  color: #ff8c00;
+  transition: opacity 0.4s ease;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 36px;
+  max-width: 500px;
+}
+
+/* ===== BUTTONS ===== */
+.btn-group {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 12px 32px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+}
+
+.btn:hover {
+  background: white;
+  color: #0d0d0d;
+}
+
+.btn-register {
+  border-color: #00cfff;
+  color: #00cfff;
+}
+
+.btn-register:hover {
+  background: #00cfff;
+  color: #0d0d0d;
+}
+
+.btn-login {
+  border-color: white;
+  color: white;
+}
+
+.btn-login:hover {
+  background: white;
+  color: #0d0d0d;
+}

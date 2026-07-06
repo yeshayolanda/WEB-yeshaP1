@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Toko JavaScript</h1>
+    
+    <p id="hasil"></p>
+
+    <script>
+        // 1. Mengambil input dari user menggunakan prompt
+        let totalBelanja = prompt("Total belanja?");
+
+        // Konversi input teks menjadi angka
+        totalBelanja = Number(totalBelanja);
+
+        // Tempat elemen HTML untuk menampilkan teks
+        let textHasil = document.getElementById("hasil");
+
+        // 2. Logika Percabangan (If-Else)
+        // Kita asumsikan minimal belanja 100000 untuk dapat hadiah
+        if (totalBelanja >= 100000) {
+            textHasil.innerText = "Selamat Anda dapat hadiah";
+        } else {
+            textHasil.innerText = "Maaf anda belum beruntung";
+        }
+    </script>
+
+</body>
+</html>

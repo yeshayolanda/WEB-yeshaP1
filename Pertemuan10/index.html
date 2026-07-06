@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hoopla - Explorer Your Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">hoopla</div>
+    <ul class="nav-links">
+      <li><a href="#">HOME</a></li>
+      <li><a href="#">LIST MOVIE</a></li>
+      <li><a href="#">CONTACT</a></li>
+      <li><a href="#">ABOUT US</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>EXPLORER YOUR MOVIES<span id="genre">ACTION</span></h1>
+    <p>Streaming film dan acara TV tak terbatas di ponsel, tablet, laptop, dan TV-mu.</p>
+    <div class="btn-group">
+      <button class="btn btn-register" id="btnRegister">REGISTER</button>
+      <button class="btn btn-login" id="btnLogin">LOGIN</button>
+    </div>
+  </section>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // ===== Ketentuan 1: Alert saat klik Register / Login =====
+    document.querySelector("#btnRegister").addEventListener("click", function() {
+      alert("Website Dalam Perbaikan");
+    });
+
+    document.querySelector("#btnLogin").addEventListener("click", function() {
+      alert("Website Dalam Perbaikan");
+    });
+
+    // ===== Ketentuan 2: Teks genre berubah setiap 4 detik =====
+    const genres = ["HORROR", "ACTION", "ROMANCE", "COMEDY"];
+    let index = 0;
+
+    const genreEl = document.querySelector("#genre");
+
+    setInterval(function() {
+      index = (index + 1) % genres.length;
+
+      // Efek fade out
+      genreEl.style.opacity = "0";
+
+      setTimeout(function() {
+        genreEl.textContent = genres[index];
+        // Efek fade in
+        genreEl.style.opacity = "1";
+      }, 400);
+
+    }, 4000);
+  </script>
+
+</body>
+</html>

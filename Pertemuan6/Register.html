@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="login.css">
+    <style>
+        /* Penyesuaian khusus halaman register agar pas di layar */
+        .login-box {
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 450px;
+            padding: 30px;
+            margin: 20px 0;
+        }
+        .gender-box {
+            margin-bottom: 30px;
+            color: #fff;
+            font-size: 16px;
+        }
+        .gender-box input {
+            margin-left: 15px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+        .login-box .user-box input {
+            margin-bottom: 25px;
+        }
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Silahkan Isikan Data</h2>
+        <form>
+            <div class="user-box">
+                <input type="text" id="fname" name="fname" required="">
+                <label for="fname">First name</label>
+            </div>
+            <div class="user-box">
+                <input type="text" id="mname" name="mname" required="">
+                <label for="mname">Middle name</label>
+            </div>
+            <div class="user-box">
+                <input type="text" id="lname" name="lname" required="">
+                <label for="lname">Last name</label>
+            </div>
+            <div class="user-box">
+                <input type="date" id="dob" name="dob" required="" placeholder=" ">
+                <label for="dob">Tanggal Lahir</label>
+            </div>
+            <div class="gender-box">
+                <label>Jenis Kelamin :</label>
+                <input type="radio" id="pria" name="gender" value="Pria" required="">
+                <label for="pria">Pria</label>
+                <input type="radio" id="wanita" name="gender" value="Wanita">
+                <label for="wanita">Wanita</label>
+            </div>
+            <div class="user-box">
+                <input type="text" id="address" name="address" required="">
+                <label for="address">Tempat Tinggal</label>
+            </div>
+            <div class="user-box">
+                <input type="email" id="email" name="email" required="">
+                <label for="email">Email</label>
+            </div>
+            <div class="user-box">
+                <input type="tel" id="phone" name="phone" required="">
+                <label for="phone">Phone</label>
+            </div>
+            <div class="user-box">
+                <input type="password" id="password" name="password" required="">
+                <label for="password">Password</label>
+            </div>
+            <a href="#">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                REGISTER
+            </a>
+        </form>
+        <div class="bawah">
+            <span class="test">Kembali <a href="login.html">Back</a></span>
+        </div>
+    </div>
+</body>
+</html>
